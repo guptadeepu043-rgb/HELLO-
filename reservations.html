@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Ubharatiya — Reservations</title>
+  <!-- Link to the shared CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <h1>The SANSKAR'S </h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservations.html">Reserve</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="login.html">Login / Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- Reservation Section -->
+  <section id="reservations">
+    <h2 style="text-align:center; color:white; margin-top: 20px;">Book a Table</h2>
+    <div class="reservation-form">
+      <form onsubmit="return validateReservation()">
+        <label>Name:</label>
+        <input type="text" id="resName" required>
+        
+        <label>Date:</label>
+        <input type="date" id="resDate" required>
+        
+        <label>Time:</label>
+        <input type="time" id="resTime" required>
+        
+        <label>Guests:</label>
+        <input type="number" id="resGuests" min="1" max="15" required>
+        
+        <button type="submit">Reserve Now</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 The Ubharatiya. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JavaScript for validation -->
+  <script>
+    function validateReservation() {
+      const name = document.getElementById("resName").value;
+      const date = document.getElementById("resDate").value;
+      const time = document.getElementById("resTime").value;
+      const guests = document.getElementById("resGuests").value;
+
+      if (!name || !date || !time || !guests) {
+        alert("Please fill all fields for reservation.");
+        return false;
+      }
+
+      alert(`Table reserved for ${guests} guests on ${date} at ${time}, under name: ${name}`);
+      return false; // prevent actual form submission
+    }
+  </script>
+
+</body>
+</html>

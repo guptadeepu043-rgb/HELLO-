@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>The Ubharatiya — Login / Sign Up</title>
+  <!-- Link to the shared CSS file -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Header / Navbar -->
+  <header>
+    <h1>The SANSKAR'S </h1>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="reservations.html">Reserve</a>
+      <a href="reviews.html">Reviews</a>
+      <a href="login.html">Login / Sign Up</a>
+    </nav>
+  </header>
+
+  <!-- Login / Sign Up Section -->
+  <section id="login">
+    <h2 style="text-align:center; color:white; margin-bottom: 20px;">Login / Sign Up</h2>
+    <div class="auth-forms">
+
+      <!-- Login Form -->
+      <form id="loginForm" onsubmit="return validateLogin()">
+        <label>Email:</label>
+        <input type="email" id="loginEmail" placeholder="Email" required>
+
+        <label>Password:</label>
+        <input type="password" id="loginPassword" placeholder="Password" required>
+
+        <button type="submit">Login</button>
+      </form>
+
+      <hr style="margin:20px 0;">
+
+      <!-- Sign Up Form -->
+      <form id="signupForm" onsubmit="return validateSignup()">
+        <label>Name:</label>
+        <input type="text" id="signupName" placeholder="Full Name" required>
+
+        <label>Email:</label>
+        <input type="email" id="signupEmail" placeholder="Email" required>
+
+        <label>Password:</label>
+        <input type="password" id="signupPassword" placeholder="Password" required>
+
+        <label>Confirm Password:</label>
+        <input type="password" id="signupConfirm" placeholder="Confirm Password" required>
+
+        <button type="submit">Sign Up</button>
+      </form>
+
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 The Ubharatiya. All Rights Reserved.</p>
+  </footer>
+
+  <!-- JavaScript for form validation -->
+  <script>
+    function validateLogin() {
+      const email = document.getElementById("loginEmail").value;
+      const pass = document.getElementById("loginPassword").value;
+
+      if (!email || !pass) {
+        alert("Please fill both email and password.");
+        return false;
+      }
+      if (pass.length < 6) {
+        alert("Password must be at least 6 characters.");
+        return false;
+      }
+      alert("Login successful!");
+      return false; // prevent form submission
+    }
+
+    function validateSignup() {
+      const name = document.getElementById("signupName").value;
+      const email = document.getElementById("signupEmail").value;
+      const pass = document.getElementById("signupPassword").value;
+      const confirm = document.getElementById("signupConfirm").value;
+
+      if (!name || !email || !pass || !confirm) {
+        alert("All fields are required.");
+        return false;
+      }
+      if (pass.length < 6) {
+        alert("Password must be at least 6 characters.");
+        return false;
+      }
+      if (pass !== confirm) {
+        alert("Passwords do not match.");
+        return false;
+      }
+      alert("Account created successfully!");
+      return false; // prevent form submission
+    }
+  </script>
+
+</body>
+</html>

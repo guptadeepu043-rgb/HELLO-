@@ -1,0 +1,155 @@
+/* style.css - full CSS from your original HTML */
+body, h1, h2, p, nav, footer, form, input, button {
+  margin:0; padding:0; font-family: 'Segoe UI', Tahoma, sans-serif;
+}
+body {
+  background-color: #fcfbf9;
+  color: #333;
+  line-height: 1.6;
+}
+a { text-decoration: none; color: inherit; }
+
+/* Header / Navbar */
+header {
+  background-color: #2e1e0f;
+  color: #f5f1ea;
+  padding: 15px 0;
+  text-align: center;
+}
+header nav a {
+  margin: 0 18px;
+  color: #f5f1ea;
+  font-weight: 500;
+  font-size: 16px;
+}
+header nav a:hover {
+  color: #ffd700;
+}
+
+/* Hero Section */
+.hero {
+  height: 700px;
+  background: url('https://media.cntraveller.in/wp-content/uploads/amp-stories/8-new-restaurants-in-bengaluru-you-must-try-karnataka-food/assets/2.jpeg') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  color: white;
+  text-shadow: 1px 1px 6px rgba(0,0,0,0.8);
+}
+.hero h2 {
+  font-size: 48px; margin-bottom: 10px;
+}
+.hero p {
+  font-size: 22px;
+}
+
+/* Menu Section */
+.menu-section {
+  padding: 40px 20px;
+  max-width: 900px;
+  margin: auto;
+}
+.menu-section h2 {
+  color: #4b3921;
+  font-size: 32px;
+  border-bottom: 2px solid #ddd;
+  display: inline-block;
+  padding-bottom: 5px;
+  margin-bottom: 20px;
+}
+.dish {
+  background: #fff;
+  padding: 15px 20px;
+  margin: 12px 0;
+  border-radius: 6px;
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+.dish img {
+  width: 120px; height: 90px;
+  object-fit: cover;
+  border-radius: 4px;
+}
+.dish .info h3 {
+  margin: 0 0 6px 0;
+  font-size: 20px;
+  color: #2e1e0f;
+}
+.dish .info p {
+  margin: 0;
+  font-size: 16px;
+  color: #555;
+}
+
+/* Reservation Section */
+#reservations {
+  background: url('https://www.tourmyindia.com/blog//wp-content/uploads/2018/06/Hotels-in-India.jpg') center/cover no-repeat;
+  background-size: cover;
+  padding: 40px 0;
+}
+#reservations .reservation-form {
+  background: rgba(255,255,255,0.9);
+  padding: 25px;
+  max-width: 400px;
+  margin: auto;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+#reservations label {
+  display: block; margin-bottom: 6px; font-weight: 500; color: #2e1e0f;
+}
+#reservations input {
+  width: 100%; padding: 8px; margin-bottom: 14px; border: 1px solid #ccc; border-radius:4px;
+}
+#reservations button {
+  width: 100%; padding: 10px; background: #2e1e0f; color: white; border:none; border-radius:4px; cursor:pointer;
+  font-size:16px;
+}
+
+/* Reviews Section */
+#reviews {
+  background: url('https://media.cnn.com/api/v1/images/stellar/prod/171122165337-ultimate-india-hotels-wildflower-hall-shimla-in-the-himalayas-an-oberoi-resort.jpg?q=w_4500,h_3000,x_0,y_0,c_fill') center/cover no-repeat;
+  background-size: cover;
+  padding: 60px 20px;
+  color: white;
+  text-shadow: 1px 1px 4px rgba(0,0,0,0.7);
+}
+#reviews h2 {
+  text-align: center; font-size: 36px; margin-bottom: 30px;
+}
+.review {
+  background: rgba(255,255,255,0.85);
+  margin: 15px auto;
+  padding: 18px;
+  max-width: 700px;
+  border-radius: 6px;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.2);
+  color: #2e1e0f;
+}
+.review p { margin:0; font-style:italic; }
+
+/* Login / Signup Section */
+#login {
+  background: url('https://media.istockphoto.com/id/868408746/photo/assorted-indian-dish.jpg?s=612x612&w=0&k=20&c=XLsAk571Z2kEe_x6TnXWSzsG95-2agp-TcYswQrKHuo=') center/cover no-repeat;
+  background-size: cover;
+  padding: 60px 20px;
+}
+.auth-forms {
+  background: rgba(255,255,255,0.9);
+  max-width: 400px; margin: auto; padding: 20px; border-radius:8px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.2);
+}
+.auth-forms label { display:block; margin-bottom:5px; font-weight:500; color:#2e1e0f; }
+.auth-forms input {
+  width: 100%; padding:8px; margin-bottom:10px; border:1px solid #ccc; border-radius:4px;
+}
+.auth-forms button {
+  width:100%; padding:10px; background:#2e1e0f; color:white; border:none; border-radius:4px; cursor:pointer; font-size:16px;
+}
+
+footer {
+  background: #2e1e0f; color:#ddd; text-align:center; padding:20px; margin-top:40px;
+}
